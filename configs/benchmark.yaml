@@ -6,8 +6,7 @@ tasks:
   - TABLE # Table
 
 datasets:  # leave it empty to consider all the datasets
-  # - nanonets_kie
-  # - nanonets_longdocbench
+  - docile
 models: [
   "gpt-4o-mini-2024-07-18",
   "gpt-4.1-2025-04-14",

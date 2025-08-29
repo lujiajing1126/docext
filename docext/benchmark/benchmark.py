@@ -718,6 +718,6 @@ class NanonetsIDPBenchmark:
 
 if __name__ == "__main__":
     benchmark = NanonetsIDPBenchmark(
-        benchmark_config_path="/home/paperspace/projects/docext/configs/benchmark.yaml",
+        benchmark_config_path="/Users/megrez/Code/shouqianba/ALG/docext/configs/benchmark.yaml",
     )
     benchmark.run_benchmark()

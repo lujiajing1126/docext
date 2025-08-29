@@ -175,3 +175,4 @@ cython_debug/
 
 # Gradio related files
 .gradio/
+docext_benchmark_cache/
